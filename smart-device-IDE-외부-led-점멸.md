@@ -12,6 +12,6 @@
 <br>
 <br>
 
-##결과
+## 결과
 
 <img src = "https://user-images.githubusercontent.com/50102517/225842057-733d21d6-d61b-4644-aaea-0347b8ebc03f.gif" />
